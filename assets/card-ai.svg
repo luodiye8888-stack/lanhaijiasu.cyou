@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="360" height="180">
+  <rect width="360" height="180" fill="#FAF8F3"/>
+  <rect x="20" y="20" width="320" height="140" fill="#E6EEF5" stroke="#0E2A47" stroke-width="1.5"/>
+  <circle cx="104" cy="90" r="38" fill="none" stroke="#0E2A47" stroke-width="2"/>
+  <circle cx="104" cy="90" r="14" fill="#D9532F"/>
+  <line x1="104" y1="38" x2="104" y2="142" stroke="#0E2A47" stroke-width="1.2"/>
+  <line x1="52" y1="90" x2="156" y2="90" stroke="#0E2A47" stroke-width="1.2"/>
+  <text x="176" y="76" fill="#0E2A47" font-family="sans-serif" font-size="18" font-weight="700">AI 工具全线直达</text>
+  <text x="176" y="102" fill="#3B5570" font-family="sans-serif" font-size="12">纯净低风控出口节点</text>
+  <text x="176" y="124" fill="#3B5570" font-family="monospace" font-size="11">稳定对话与开发调用</text>
+</svg>
